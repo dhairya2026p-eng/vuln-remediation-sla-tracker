@@ -12,5 +12,5 @@ jobs:
           python-version: "3.12"
       - run: pip install pytest
       - run: python data/gen_synthetic.py
-      - run: pytest -q
+      - run: python -m pytest -q
       - run: python -m vulntracker.cli data/sample_scan_export.csv --as-of 2026-12-01
